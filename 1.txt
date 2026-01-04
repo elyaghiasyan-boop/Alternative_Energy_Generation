@@ -1,0 +1,38 @@
+Installed Renewable Energy Capacity per Capita (Indicator 7.b.1)
+Installed renewable energy capacity per capita is a core indicator used by the United Nations Statistics Division (UNSD) to measure how much renewable electricity-generating infrastructure exists relative to population size. It reflects not only technological deployment but also equity in access to modern energy systems.
+As of 2023, the global average renewable energy capacity stood at approximately 478 watts per person. This global figure, however, masks substantial disparities between regions and development groups.
+In developing countries, installed renewable capacity reached 341 watts per person, while developed countries recorded 1,162 watts per person—roughly 3.4 times higher. This gap highlights structural inequalities in investment capacity, infrastructure development, grid readiness, and access to finance.
+The disparity is even more pronounced in the world’s most vulnerable regions. Sub-Saharan Africa and Least Developed Countries (LDCs) each averaged only around 40 watts per person, indicating extremely limited renewable infrastructure relative to population size. Landlocked Developing Countries (LLDCs) performed slightly better at approximately 105 watts per person, while Small Island Developing States (SIDS) reached about 110 watts per person, often due to targeted solar and wind projects aimed at reducing fuel import dependence.
+Despite these gaps, progress is evident. Since 2015, developing countries have nearly doubled their renewable capacity per capita—from about 155 watts to 341 watts per person by 2023. This growth reflects falling technology costs, expanding policy support, and increasing international and domestic investment, even though absolute levels remain far below those of advanced economies.
+Renewable Energy Share in Total Final Energy Consumption
+While installed capacity measures infrastructure, the renewable share in total final energy consumption captures how energy is actually used across electricity, heating, cooling, and transport.
+Globally, renewables accounted for approximately 17.9% of total final energy consumption in 2022. This figure includes electricity generation, heating fuels, and transport energy, offering a comprehensive view of energy system transformation.
+Although this represents gradual improvement, the pace remains insufficient to meet long-term sustainability and climate goals. The relatively modest share reflects continued reliance on fossil fuels for industrial heat, transport, and cooking—particularly in developing economies where electrification is incomplete.
+Electricity Generation Mix in Developing and Emerging Economies
+Electricity generation provides a clearer picture of where renewables are gaining traction fastest. According to the IEA Global Energy Review 2025, renewable electricity shares vary widely across major developing regions.
+In China, the world’s largest developing electricity system, renewables (primarily hydro, wind, and solar) account for around 35% of electricity generation. Massive investment in solar and wind has driven rapid growth, although coal remains a significant part of the system.
+In India, renewables supply approximately 20% of total electricity, with coal still dominating power generation. Southeast Asia shows a similar pattern, with renewables providing about 25% of electricity, while coal and gas continue to underpin baseload generation.
+These patterns illustrate a key structural reality: even where renewable capacity is expanding rapidly, fossil fuels—especially coal—continue to dominate electricity systems in many developing economies, largely due to energy security concerns, existing infrastructure, and rising demand.
+Growth Dynamics and Global Trends
+Renewable energy expansion has accelerated sharply in recent years. In 2024, renewables accounted for approximately 92.5% of all new global power capacity additions, driven mainly by solar and wind installations.
+Globally, renewable capacity per capita has grown at an average rate of about 9.4% per year over the past five years, while developing regions experienced even faster growth, reaching around 17% growth in 2023 alone. This reflects a catch-up dynamic, where emerging economies expand from a lower base.
+Financing and Investment Patterns
+Despite rapid deployment, financing remains a major constraint. International public clean energy finance to developing countries increased to approximately USD 21.6 billion in 2023, representing a 27% increase from 2022. However, this level remains below mid-2010s peaks and far short of what is required to meet global climate and development targets.
+Investment remains highly concentrated in a limited number of middle-income countries, leaving many low-income and fragile states underfunded.
+Access and Equity Gaps
+Energy transition progress must be understood alongside access challenges. Hundreds of millions of people in least developed countries still lack reliable electricity access, particularly in Sub-Saharan Africa and parts of South Asia.
+Capacity disparities persist: developing countries’ renewable capacity per capita remains only about 30% of developed-country levels. This imbalance reinforces broader inequalities in economic development, health outcomes, education, and digital inclusion.
+Global Renewable Capacity and Technology Breakdown (2024–2025)
+By the end of 2024, total global renewable power capacity reached approximately 4,443 gigawatts (4.4 terawatts), representing about 46.2% of total installed global power capacity. Renewables expanded by a record 585 GW in a single year, equivalent to 15.1% annual growth.
+Technology-specific capacity levels show clear leaders:
+•	Solar PV: ~1,865 GW, with annual growth of about 32%
+•	Hydropower: ~1,283 GW, continuing steady expansion
+•	Wind: ~1,133 GW, growing at about 11% annually
+•	Bioenergy: ~151 GW
+•	Geothermal: ~15 GW
+•	Off-grid renewables: ~14.3 GW, nearly tripling in 2024
+Despite this growth, current deployment rates remain insufficient to meet the COP28 target of tripling global renewable capacity to 11 TW by 2030.
+Electricity Generation Outlook to 2030
+Looking forward, renewables are projected to become the largest global electricity source by 2025–2026, surpassing coal. By 2030, renewables could supply approximately 43% of global electricity generation, with solar PV meeting more than 90% of new electricity demand growth.
+Total renewable electricity generation is expected to rise from 9,900 TWh in 2024 to about 16,200 TWh by 2030. Achieving this trajectory would require annual capacity additions exceeding 1,120 GW per year, significantly above current levels.
+
